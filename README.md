@@ -28,5 +28,3 @@ A categorized list of my public projects (excluding forks and selected repos).
 ## Hackathons & Competition Projects
 - [quant-hackathon](https://github.com/forknay/quant-hackathon) — A FIAM quant-focused hackathon project.
 
-## Other / Miscellaneous
-- [maxime](https://github.com/forknay/maxime) — A C-language project repository.
